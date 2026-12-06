@@ -1,0 +1,268 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Apple iPhone 15 Pro",
+      "slug": "apple-iphone-15-pro",
+      "price": 1299,
+      "oldPrice": 1399,
+      "image": "https://picsum.photos/seed/iphone15/600/600",
+      "categoryId": 1,
+      "rating": 4.9,
+      "reviewsCount": 128,
+      "stock": 25,
+      "description": "Titan korpusli, A17 Pro chipli eng yangi iPhone.",
+      "createdAt": "2026-01-10"
+    },
+    {
+      "id": 2,
+      "title": "Samsung Galaxy S24 Ultra",
+      "slug": "samsung-galaxy-s24-ultra",
+      "price": 1199,
+      "oldPrice": 1299,
+      "image": "https://picsum.photos/seed/galaxys24/600/600",
+      "categoryId": 1,
+      "rating": 4.8,
+      "reviewsCount": 96,
+      "stock": 18,
+      "description": "200MP kamera va S Pen bilan flagman smartfon.",
+      "createdAt": "2026-01-12"
+    },
+    {
+      "id": 3,
+      "title": "MacBook Pro 14 M3",
+      "slug": "macbook-pro-14-m3",
+      "price": 1999,
+      "oldPrice": 2199,
+      "image": "https://picsum.photos/seed/macbookpro/600/600",
+      "categoryId": 2,
+      "rating": 4.9,
+      "reviewsCount": 74,
+      "stock": 12,
+      "description": "M3 chip, 14 dyuymli Liquid Retina XDR displey.",
+      "createdAt": "2026-01-15"
+    },
+    {
+      "id": 4,
+      "title": "Dell XPS 13 Plus",
+      "slug": "dell-xps-13-plus",
+      "price": 1349,
+      "oldPrice": 1499,
+      "image": "https://picsum.photos/seed/dellxps/600/600",
+      "categoryId": 2,
+      "rating": 4.6,
+      "reviewsCount": 41,
+      "stock": 20,
+      "description": "Yengil va kuchli ultrabuk noutbuk.",
+      "createdAt": "2026-01-18"
+    },
+    {
+      "id": 5,
+      "title": "Sony WH-1000XM5",
+      "slug": "sony-wh-1000xm5",
+      "price": 349,
+      "oldPrice": 399,
+      "image": "https://picsum.photos/seed/sonywh/600/600",
+      "categoryId": 3,
+      "rating": 4.8,
+      "reviewsCount": 210,
+      "stock": 40,
+      "description": "Dunyoning eng yaxshi shovqinni so'ndiruvchi quloqchinlaridan biri.",
+      "createdAt": "2026-01-20"
+    },
+    {
+      "id": 6,
+      "title": "AirPods Pro 2",
+      "slug": "airpods-pro-2",
+      "price": 249,
+      "oldPrice": 279,
+      "image": "https://picsum.photos/seed/airpodspro/600/600",
+      "categoryId": 3,
+      "rating": 4.7,
+      "reviewsCount": 305,
+      "stock": 60,
+      "description": "Active Noise Cancellation va USB-C quvvatlash.",
+      "createdAt": "2026-01-22"
+    },
+    {
+      "id": 7,
+      "title": "Apple Watch Series 9",
+      "slug": "apple-watch-series-9",
+      "price": 429,
+      "oldPrice": 459,
+      "image": "https://picsum.photos/seed/applewatch9/600/600",
+      "categoryId": 4,
+      "rating": 4.7,
+      "reviewsCount": 88,
+      "stock": 30,
+      "description": "Double tap imkoniyati va yorqin displey.",
+      "createdAt": "2026-01-24"
+    },
+    {
+      "id": 8,
+      "title": "Samsung Galaxy Watch 6",
+      "slug": "samsung-galaxy-watch-6",
+      "price": 299,
+      "oldPrice": 329,
+      "image": "https://picsum.photos/seed/galaxywatch6/600/600",
+      "categoryId": 4,
+      "rating": 4.5,
+      "reviewsCount": 52,
+      "stock": 35,
+      "description": "Sog'liqni kuzatuvchi aqlli soat.",
+      "createdAt": "2026-01-26"
+    },
+    {
+      "id": 9,
+      "title": "Anker Power Bank 20000mAh",
+      "slug": "anker-power-bank-20000",
+      "price": 59,
+      "oldPrice": 79,
+      "image": "https://picsum.photos/seed/anker/600/600",
+      "categoryId": 5,
+      "rating": 4.6,
+      "reviewsCount": 143,
+      "stock": 100,
+      "description": "Tez quvvatlovchi 20000mAh portativ batareya.",
+      "createdAt": "2026-01-28"
+    },
+    {
+      "id": 10,
+      "title": "Logitech MX Master 3S",
+      "slug": "logitech-mx-master-3s",
+      "price": 99,
+      "oldPrice": 119,
+      "image": "https://picsum.photos/seed/mxmaster/600/600",
+      "categoryId": 5,
+      "rating": 4.8,
+      "reviewsCount": 167,
+      "stock": 75,
+      "description": "Professional darajadagi simsiz sichqoncha.",
+      "createdAt": "2026-01-30"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Smartfonlar",
+      "slug": "smartfonlar",
+      "image": "https://picsum.photos/seed/cat-phones/400/400"
+    },
+    {
+      "id": 2,
+      "name": "Noutbuklar",
+      "slug": "noutbuklar",
+      "image": "https://picsum.photos/seed/cat-laptops/400/400"
+    },
+    {
+      "id": 3,
+      "name": "Quloqchinlar",
+      "slug": "quloqchinlar",
+      "image": "https://picsum.photos/seed/cat-audio/400/400"
+    },
+    {
+      "id": 4,
+      "name": "Aqlli soatlar",
+      "slug": "aqlli-soatlar",
+      "image": "https://picsum.photos/seed/cat-watches/400/400"
+    },
+    {
+      "id": 5,
+      "name": "Aksessuarlar",
+      "slug": "aksessuarlar",
+      "image": "https://picsum.photos/seed/cat-accessories/400/400"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Muzaffar Admin",
+      "email": "admin@avion.uz",
+      "password": "admin123",
+      "role": "admin",
+      "createdAt": "2026-01-01"
+    },
+    {
+      "id": 2,
+      "name": "Ali Valiyev",
+      "email": "ali@example.com",
+      "password": "user123",
+      "role": "customer",
+      "createdAt": "2026-01-15"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 2,
+      "items": [
+        { "productId": 5, "title": "Sony WH-1000XM5", "price": 349, "qty": 1 }
+      ],
+      "total": 349,
+      "status": "delivered",
+      "address": "Toshkent, Chilonzor tumani",
+      "phone": "+998901234567",
+      "createdAt": "2026-02-02"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "items": [
+        { "productId": 9, "title": "Anker Power Bank 20000mAh", "price": 59, "qty": 2 }
+      ],
+      "total": 118,
+      "status": "pending",
+      "address": "Toshkent, Yunusobod tumani",
+      "phone": "+998901234567",
+      "createdAt": "2026-02-10"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "productId": 5,
+      "userId": 2,
+      "author": "Ali Valiyev",
+      "rating": 5,
+      "comment": "Ajoyib shovqin so'ndirish, juda mamnunman.",
+      "createdAt": "2026-02-05"
+    },
+    {
+      "id": 2,
+      "productId": 1,
+      "userId": 2,
+      "author": "Ali Valiyev",
+      "rating": 4,
+      "comment": "Kamera zo'r, batareya biroz kichik.",
+      "createdAt": "2026-02-07"
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "name": "Dilshod Karimov",
+      "email": "dilshod@example.com",
+      "subject": "Yetkazib berish haqida",
+      "message": "Buyurtmani qancha vaqtda yetkazasizlar?",
+      "isRead": false,
+      "createdAt": "2026-02-12"
+    }
+  ],
+  "subscribers": [
+    { "id": 1, "email": "ali@example.com", "createdAt": "2026-01-20" },
+    { "id": 2, "email": "dilshod@example.com", "createdAt": "2026-02-01" }
+  ],
+  "wishlist": [
+    { "id": 1, "userId": 2, "productId": 3 }
+  ],
+  "cart": [],
+  "settings": {
+    "id": 1,
+    "siteName": "Avion",
+    "phone": "+998 71 200 00 00",
+    "email": "info@avion.uz",
+    "address": "Toshkent shahri",
+    "currency": "USD",
+    "language": "uz"
+  }
+}

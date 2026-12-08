@@ -20,6 +20,193 @@
     -webkit-font-smoothing: antialiased;
   }
 
+  .avion-home {
+    --avion-ink: #2a2a27;
+    --avion-muted: #73736d;
+    --avion-paper: #f7f6f2;
+    --avion-blue: #304b59;
+    color: var(--avion-ink);
+    background: #fff;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  }
+
+  .avion-products-page { --catalog-ink: #272824; --catalog-muted: #77776f; --catalog-paper: #f6f5f1; background: #fff; color: var(--catalog-ink); font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  .avion-products-banner { min-height: 270px; padding: 58px 24px; background: #e6e9e3; text-align: center; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+  .avion-page-eyebrow { margin: 0 0 12px; color: #7c8178; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; }
+  .avion-products-banner h1 { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(35px, 5vw, 58px); letter-spacing: -.04em; }
+  .avion-products-banner > p:last-child { margin: 14px 0 0; color: #686b64; font-size: 14px; }
+  .avion-catalog { max-width: 1320px; margin: 0 auto; padding: 68px 40px 80px; }
+  .avion-catalog-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; }
+  .avion-catalog-heading h2 { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: 37px; font-weight: 400; letter-spacing: -.03em; }
+  .avion-sort-label { display: flex; align-items: center; gap: 12px; color: var(--catalog-muted); font-size: 12px; }
+  .avion-sort-label select { padding: 11px 32px 11px 12px; border: 1px solid #deded8; background: white; color: var(--catalog-ink); font: inherit; }
+  .avion-catalog-tools { margin-top: 32px; padding: 16px 0; border-top: 1px solid #e8e7e2; border-bottom: 1px solid #e8e7e2; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+  .avion-category-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+  .avion-category-filters button { padding: 9px 15px; border: 1px solid #e2e1dc; border-radius: 2px; background: white; color: #66665f; font-size: 12px; }
+  .avion-category-filters button.active, .avion-category-filters button:hover { border-color: #304b59; background: #304b59; color: white; }
+  .avion-product-search { min-width: 220px; height: 39px; padding: 0 10px; border: 1px solid #deded8; display: flex; align-items: center; gap: 8px; color: #77776f; }
+  .avion-product-search span { font-size: 22px; }
+  .avion-product-search input { width: 100%; border: 0; outline: 0; background: transparent; color: var(--catalog-ink); font: inherit; font-size: 12px; }
+  .avion-product-count { margin: 23px 0 18px; color: var(--catalog-muted); font-size: 11px; }
+  .avion-catalog-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 42px 20px; }
+  .avion-catalog-card { min-width: 0; }
+  .avion-catalog-photo { aspect-ratio: 1 / 1.08; position: relative; display: block; overflow: hidden; background: var(--catalog-paper); }
+  .avion-catalog-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s; }
+  .avion-catalog-card:hover .avion-catalog-photo img { transform: scale(1.04); }
+  .avion-sale-badge { position: absolute; top: 12px; left: 12px; padding: 6px 9px; background: white; font-size: 10px; }
+  .avion-catalog-card-copy { min-height: 76px; padding-top: 14px; display: flex; justify-content: space-between; gap: 8px; }
+  .avion-catalog-title { font-family: Georgia, 'Times New Roman', serif; font-size: 17px; }
+  .avion-catalog-description { max-width: 225px; margin: 6px 0 0; color: var(--catalog-muted); font-size: 11px; line-height: 1.5; }
+  .avion-rating { padding-top: 2px; color: #9a7d48; font-size: 11px; white-space: nowrap; }
+  .avion-catalog-card-bottom { min-height: 42px; margin-top: 8px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .avion-catalog-card-bottom > div { display: flex; align-items: center; gap: 8px; }
+  .avion-catalog-card-bottom strong { font-size: 13px; font-weight: 500; }
+  .avion-catalog-card-bottom del { color: #999; font-size: 11px; }
+  .avion-catalog-card-bottom button { padding: 10px 12px; border: 0; background: #304b59; color: #fff; font-size: 10px; transition: background .2s; }
+  .avion-catalog-card-bottom button:hover { background: #263d48; }
+  .avion-catalog-card-bottom button:disabled { background: #c8c8c2; cursor: not-allowed; }
+  .avion-empty-products { padding: 75px 20px; text-align: center; }
+  .avion-empty-products > span { color: #8f9b92; font-size: 40px; }
+  .avion-empty-products h3 { margin: 10px 0; font-family: Georgia, serif; font-size: 25px; font-weight: 400; }
+  .avion-empty-products p { color: var(--catalog-muted); font-size: 13px; }
+  .avion-empty-products button { margin-top: 13px; padding: 12px 18px; border: 0; background: #304b59; color: white; }
+  .avion-catalog-promise { padding: 35px max(40px, calc((100% - 1240px)/2)); background: #f6f5f1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+  .avion-catalog-promise > div { display: flex; align-items: center; gap: 14px; }
+  .avion-catalog-promise > div > span { color: #304b59; font-size: 25px; }
+  .avion-catalog-promise p { margin: 0; color: var(--catalog-muted); font-size: 11px; line-height: 1.7; }
+  .avion-catalog-promise strong { color: var(--catalog-ink); font-size: 12px; font-weight: 500; }
+  .avion-catalog-promise a { text-decoration: underline; text-underline-offset: 2px; }
+
+  .avion-promo { padding: 10px 20px; background: var(--avion-blue); color: #fff; text-align: center; font-size: 12px; letter-spacing: .04em; }
+  .avion-promo a { margin-left: 5px; text-decoration: underline; text-underline-offset: 3px; }
+  .avion-header { min-height: 104px; max-width: 1440px; margin: auto; padding: 0 5.5%; display: grid; grid-template-columns: 100px 1fr 76px; align-items: center; border-bottom: 1px solid #ecebe7; gap: 28px; }
+  .avion-wordmark { font-family: Georgia, serif; font-size: 31px; letter-spacing: -.08em; }
+  .avion-header nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 22px; }
+  .avion-header nav a { color: #696963; font-size: 12px; transition: color .2s; }
+  .avion-header nav a:hover, .avion-actions a:hover { color: #a2765e; }
+  .avion-actions { display: flex; justify-content: end; gap: 20px; font-size: 23px; }
+  .avion-hero { max-width: 1440px; min-height: 570px; margin: auto; padding: 35px 5.5% 64px; display: grid; grid-template-columns: .84fr 1.16fr; align-items: stretch; }
+  .avion-hero-copy { min-height: 470px; padding: 10% 11% 7% 12%; background: var(--avion-blue); color: #fff; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; }
+  .avion-eyebrow { margin: 0 0 15px; color: var(--avion-muted); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; }
+  .avion-hero-copy .avion-eyebrow { color: #c4d0d3; }
+  .avion-hero h1 { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(39px, 4.2vw, 62px); line-height: 1.07; letter-spacing: -.04em; }
+  .avion-hero-intro { max-width: 360px; margin: 22px 0 27px; color: #e1e7e8; font-size: 14px; line-height: 1.8; }
+  .avion-button { min-height: 52px; padding: 0 22px; display: inline-flex; align-items: center; justify-content: space-between; gap: 35px; font-size: 12px; transition: background .2s, color .2s; }
+  .avion-button span, .avion-text-link span { font-size: 17px; }
+  .avion-button-light { background: rgba(255,255,255,.13); color: #fff; }
+  .avion-button-light:hover { background: #fff; color: var(--avion-ink); }
+  .avion-hero-note { width: 100%; margin-top: auto; padding-top: 48px; display: flex; justify-content: space-between; color: #cfdbdd; font-size: 10px; }
+  .avion-hero-image { min-height: 470px; background: #d4c8b5 url('https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1500&q=90') center 54%/cover no-repeat; }
+  .avion-benefits, .avion-collections, .avion-products { max-width: 1440px; margin: auto; padding: 70px 7.5%; }
+  .avion-benefits { text-align: center; }
+  .avion-home h2 { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(29px, 3vw, 39px); line-height: 1.18; font-weight: 400; letter-spacing: -.035em; }
+  .avion-benefit-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin-top: 49px; text-align: left; }
+  .avion-benefit-icon { color: var(--avion-blue); font-size: 28px; }
+  .avion-benefit h3 { margin: 14px 0 8px; font-family: Georgia, serif; font-size: 17px; font-weight: 400; }
+  .avion-benefit p { max-width: 235px; margin: 0; color: var(--avion-muted); font-size: 12px; line-height: 1.7; }
+  .avion-collections { background: var(--avion-paper); max-width: none; padding-left: max(7.5%, calc((100% - 1224px)/2)); padding-right: max(7.5%, calc((100% - 1224px)/2)); }
+  .avion-section-heading { margin-bottom: 27px; display: flex; align-items: end; justify-content: space-between; gap: 20px; }
+  .avion-section-heading .avion-eyebrow { margin-bottom: 9px; }
+  .avion-text-link { padding-bottom: 4px; border-bottom: 1px solid #c7c5bf; font-size: 12px; }
+  .avion-collection-grid { min-height: 465px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 14px; }
+  .avion-collection { min-height: 220px; position: relative; display: flex; align-items: end; background-size: cover; background-position: center; color: white; overflow: hidden; transition: background-size .3s; }
+  .avion-collection:hover { filter: brightness(1.05); }
+  .avion-collection.md\:col-span-2 { grid-column: 1; grid-row: span 2; }
+  .avion-collection-copy { position: relative; width: 100%; padding: 21px 24px; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2px 10px; }
+  .avion-collection-copy > span:first-child { grid-column: 1; font-size: 11px; opacity: .85; white-space: pre-line; }
+  .avion-collection-copy strong { grid-column: 1; font-family: Georgia, serif; font-size: 25px; font-weight: 400; }
+  .avion-collection-arrow { grid-column: 2; grid-row: 1/3; font-size: 20px; }
+  .avion-products { padding-top: 77px; padding-bottom: 85px; text-align: center; }
+  .avion-products .avion-section-heading { text-align: left; }
+  .avion-product-grid { margin: 30px 0 40px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; text-align: left; }
+  .avion-product-image { aspect-ratio: 1 / 1.04; overflow: hidden; background: var(--avion-paper); }
+  .avion-product-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+  .avion-product:hover img { transform: scale(1.04); }
+  .avion-product h3 { margin: 14px 0 5px; font-family: Georgia, serif; font-size: 17px; font-weight: 400; }
+  .avion-product p { margin: 0; color: var(--avion-muted); font-size: 13px; }
+  .avion-button-dark { min-width: 188px; background: var(--avion-blue); color: #fff; }
+  .avion-button-dark:hover { background: #263f4b; }
+  .avion-club { max-width: 1440px; min-height: 425px; margin: 0 auto 80px; padding: 0 7.5%; display: grid; grid-template-columns: 1fr 1fr; }
+  .avion-club-copy { padding: 10% 12%; background: var(--avion-paper); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+  .avion-club-copy > p:not(.avion-eyebrow) { max-width: 420px; color: var(--avion-muted); font-size: 13px; line-height: 1.8; }
+  .avion-club form { width: 100%; max-width: 440px; margin-top: 13px; display: flex; }
+  .avion-club input { min-width: 0; flex: 1; height: 51px; padding: 0 13px; border: 1px solid #dfded9; background: #fff; color: var(--avion-ink); font-size: 12px; }
+  .avion-club button { padding: 0 22px; border: 0; background: var(--avion-blue); color: #fff; font-size: 12px; }
+  .avion-club-image { min-height: 330px; background: #c3b29d url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85') center/cover no-repeat; }
+  .avion-about { padding: 70px 20px 96px; background: var(--avion-blue); color: #fff; text-align: center; }
+  .avion-about .avion-eyebrow { color: #c4d0d3; }
+  .avion-about h2 { margin-bottom: 25px; font-size: clamp(24px, 3vw, 36px); }
+  .avion-button-outline { border: 1px solid rgba(255,255,255,.4); color: #fff; }
+  .avion-button-outline:hover { background: #fff; color: var(--avion-blue); }
+  .avion-home .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+  @media (max-width: 900px) {
+    .avion-catalog { padding: 56px 24px; }
+    .avion-catalog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 15px; }
+    .avion-catalog-tools { align-items: flex-start; flex-direction: column; }
+    .avion-product-search { width: 100%; }
+    .avion-catalog-promise { padding-left: 24px; padding-right: 24px; }
+    .avion-header { grid-template-columns: 90px 1fr 65px; gap: 12px; padding: 0 4%; }
+    .avion-header nav { gap: 13px; }
+    .avion-header nav a { font-size: 11px; }
+    .avion-hero { padding-left: 4%; padding-right: 4%; min-height: 480px; }
+    .avion-hero-copy, .avion-hero-image { min-height: 410px; }
+    .avion-hero-copy { padding: 8%; }
+    .avion-benefits, .avion-products { padding-left: 5%; padding-right: 5%; }
+    .avion-collections { padding-left: 5%; padding-right: 5%; }
+    .avion-club { padding: 0 5%; }
+  }
+  @media (max-width: 640px) {
+    .avion-products-banner { min-height: 220px; padding: 42px 20px; }
+    .avion-products-banner > p:last-child { max-width: 320px; line-height: 1.6; }
+    .avion-catalog { padding: 43px 18px 58px; }
+    .avion-catalog-heading { align-items: flex-start; flex-direction: column; }
+    .avion-catalog-heading h2 { font-size: 32px; }
+    .avion-sort-label { width: 100%; justify-content: space-between; }
+    .avion-sort-label select { flex: 1; max-width: 240px; }
+    .avion-catalog-tools { margin-top: 22px; }
+    .avion-category-filters { flex-wrap: nowrap; max-width: calc(100vw - 36px); overflow-x: auto; padding-bottom: 2px; }
+    .avion-category-filters button { white-space: nowrap; }
+    .avion-catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 27px 11px; }
+    .avion-catalog-card-copy { min-height: 79px; }
+    .avion-catalog-title { font-size: 15px; }
+    .avion-catalog-description { font-size: 10px; }
+    .avion-rating { font-size: 10px; }
+    .avion-catalog-card-bottom { align-items: flex-start; flex-direction: column; }
+    .avion-catalog-card-bottom button { width: 100%; }
+    .avion-catalog-promise { padding: 26px 22px; grid-template-columns: 1fr; gap: 18px; }
+    .avion-promo { font-size: 10px; }
+    .avion-header { min-height: 78px; grid-template-columns: 1fr auto; padding: 0 20px; }
+    .avion-wordmark { font-size: 28px; }
+    .avion-header nav { grid-column: 1 / -1; grid-row: 2; justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; padding: 0 0 13px; }
+    .avion-header nav a { white-space: nowrap; }
+    .avion-actions { grid-column: 2; grid-row: 1; }
+    .avion-hero { padding: 18px 16px 43px; grid-template-columns: 1fr; }
+    .avion-hero-copy { min-height: 400px; padding: 40px 28px 24px; }
+    .avion-hero h1 { font-size: 43px; }
+    .avion-hero-image { min-height: 300px; }
+    .avion-hero-note { padding-top: 39px; }
+    .avion-benefits, .avion-products { padding: 54px 20px; }
+    .avion-benefit-grid { grid-template-columns: repeat(2, 1fr); gap: 27px 16px; margin-top: 35px; }
+    .avion-benefit h3 { font-size: 15px; }
+    .avion-benefit p { font-size: 11px; }
+    .avion-collections { padding: 54px 20px; }
+    .avion-collection-grid { min-height: auto; grid-template-columns: 1fr 1fr; grid-template-rows: 250px 165px; gap: 9px; }
+    .avion-collection.md\:col-span-2 { grid-column: 1 / -1; grid-row: auto; }
+    .avion-collection { min-height: 160px; }
+    .avion-collection-copy { padding: 15px; }
+    .avion-collection-copy strong { font-size: 20px; }
+    .avion-section-heading { align-items: end; }
+    .avion-text-link { white-space: nowrap; font-size: 11px; }
+    .avion-product-grid { grid-template-columns: repeat(2, 1fr); gap: 24px 12px; }
+    .avion-product h3 { font-size: 15px; }
+    .avion-club { margin-bottom: 45px; padding: 0 20px; grid-template-columns: 1fr; }
+    .avion-club-copy { padding: 38px 25px; }
+    .avion-club-image { min-height: 270px; }
+    .avion-about { padding: 58px 18px 65px; }
+    .avion-about h2 br { display: none; }
+  }
+
   a {
     color: inherit;
     text-decoration: none;

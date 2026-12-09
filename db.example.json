@@ -180,6 +180,10 @@
       "email": "admin@avion.uz",
       "password": "admin123",
       "role": "admin",
+      "blocked": false,
+      "avatar": "https://picsum.photos/seed/admin-avatar/200/200",
+      "phone": "+998901112233",
+      "address": "Toshkent shahri, Amir Temur ko'chasi",
       "createdAt": "2026-01-01"
     },
     {
@@ -188,6 +192,10 @@
       "email": "ali@example.com",
       "password": "user123",
       "role": "customer",
+      "blocked": false,
+      "avatar": "https://picsum.photos/seed/ali-avatar/200/200",
+      "phone": "+998901234567",
+      "address": "Toshkent, Chilonzor tumani",
       "createdAt": "2026-01-15"
     }
   ],

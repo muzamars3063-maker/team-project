@@ -30,6 +30,7 @@ export default function Products() {
   const [sort, setSort] = useState('featured')
   const [query, setQuery] = useState('')
   const [loading, setLoading] = useState(true)
+  const [error, setError] = useState('')
   const [addedId, setAddedId] = useState(null)
   const { addToCart } = useCart()
 
@@ -42,8 +43,11 @@ export default function Products() {
         if (Array.isArray(categoryData) && categoryData.length) {
           setCategories([{ id: 0, name: 'Barchasi' }, ...categoryData])
         }
+        setError('')
       })
-      .catch(() => {})
+      .catch(() => {
+        if (active) setError("Mahsulotlarni serverdan yuklab bo‘lmadi. `npm run api` ishlayotganini tekshiring.")
+      })
       .finally(() => { if (active) setLoading(false) })
     return () => { active = false }
   }, [])
@@ -90,6 +94,12 @@ export default function Products() {
           </div>
           <label className="avion-product-search"><span aria-hidden="true">⌕</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Mahsulot qidirish" aria-label="Mahsulot qidirish" /></label>
         </div>
+
+        {error && (
+          <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-700">
+            {error}
+          </p>
+        )}
 
         <p className="avion-product-count">{loading ? 'Mahsulotlar yuklanmoqda…' : `${visibleProducts.length} ta mahsulot`}</p>
         {visibleProducts.length ? <div className="avion-catalog-grid">

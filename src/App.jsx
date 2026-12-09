@@ -1,6 +1,7 @@
 import { Link, Route, Routes } from 'react-router-dom'
 import MainLayout from './layouts/MainLayout.jsx'
 import AdminLayout from './layouts/AdminLayout.jsx'
+import ProtectedRoute from './components/ProtectedRoute.jsx'
 
 import Home from './pages/Home/index.jsx'
 import Search from './pages/Search/index.jsx'
@@ -34,7 +35,7 @@ function NotFound() {
       <p className="mt-2 text-slate-500">Kechirasiz, siz izlagan sahifa mavjud emas.</p>
       <Link
         to="/"
-        className="mt-6 inline-block rounded-lg bg-slate-900 px-5 py-2.5 text-sm font-medium text-white hover:bg-slate-700"
+        className="mt-6 inline-block rounded-xl bg-[#2A254B] px-5 py-2.5 text-sm font-medium text-white hover:bg-[#3b3469]"
       >
         Bosh sahifaga qaytish
       </Link>
@@ -54,7 +55,14 @@ export default function App() {
         <Route path="cart" element={<Cart />} />
         <Route path="checkout" element={<Checkout />} />
         <Route path="auth" element={<Auth />} />
-        <Route path="profile" element={<Profile />} />
+        <Route
+          path="profile"
+          element={
+            <ProtectedRoute>
+              <Profile />
+            </ProtectedRoute>
+          }
+        />
         <Route path="wishlist" element={<Wishlist />} />
         <Route path="about" element={<About />} />
         <Route path="landing" element={<Landing />} />
@@ -62,7 +70,14 @@ export default function App() {
         <Route path="*" element={<NotFound />} />
       </Route>
 
-      <Route path="admin" element={<AdminLayout />}>
+      <Route
+        path="admin"
+        element={
+          <ProtectedRoute requireAdmin>
+            <AdminLayout />
+          </ProtectedRoute>
+        }
+      >
         <Route index element={<Dashboard />} />
         <Route path="subscribers" element={<Subscribers />} />
         <Route path="categories" element={<Categories />} />
@@ -76,6 +91,3 @@ export default function App() {
     </Routes>
   )
 }
-
-
-
